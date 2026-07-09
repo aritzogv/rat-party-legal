@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -10,53 +10,332 @@
     h2 { font-size: 1.2rem; margin-top: 2rem; }
     p, li { font-size: 1rem; }
     a.back { display: inline-block; margin-bottom: 1.5rem; }
+    .lang-bar { display: flex; justify-content: flex-end; margin-bottom: 1rem; }
+    .lang-bar select { font-size: 1rem; padding: 4px 8px; }
+    .lang-block { display: none; }
+    .lang-block.active { display: block; }
   </style>
 </head>
 <body>
+  <div class="lang-bar">
+    <select id="langSelect" aria-label="Language / Idioma">
+      <option value="es">Español</option>
+      <option value="en">English</option>
+      <option value="fr">Français</option>
+      <option value="it">Italiano</option>
+      <option value="de">Deutsch</option>
+      <option value="pt">Português</option>
+    </select>
+  </div>
+
   <a class="back" href="./">&larr; Rat Party</a>
-  <h1>Privacy Policy — Rat Party</h1>
-  <p><em>Last updated: July 9, 2026</em></p>
 
-  <p>Rat Party ("we", "our", or "the app") is a local multiplayer drinking game for Android and iOS. This policy explains what data is collected and how it is used.</p>
+  <div class="lang-block" data-lang="es">
+    <h1>Política de Privacidad — Rat Party</h1>
+    <p><em>Última actualización: 9 de julio de 2026</em></p>
 
-  <h2>1. Data we collect directly</h2>
-  <p>We do not collect, transmit, or store any personal data on our servers. The app works entirely offline. The only data stored is saved locally on your device:</p>
-  <ul>
-    <li><strong>Player names</strong> — entered by you, stored on your device only, never transmitted.</li>
-    <li><strong>App preferences</strong> — language, haptics setting, age gate acceptance, and premium status. Stored locally on your device only.</li>
-  </ul>
+    <p>Rat Party ("nosotros" o "la app") es un juego de fiesta multijugador local para Android e iOS. Esta política explica qué datos se recopilan y cómo se utilizan.</p>
 
-  <h2>2. Third-party SDKs</h2>
-  <p>The app integrates the following third-party services, which may collect data independently:</p>
+    <h2>1. Datos que recopilamos directamente</h2>
+    <p>No recopilamos, transmitimos ni almacenamos ningún dato personal en nuestros servidores. La app funciona totalmente sin conexión. Los únicos datos guardados se almacenan localmente en tu dispositivo:</p>
+    <ul>
+      <li><strong>Nombres de jugadores</strong> — introducidos por ti, almacenados solo en tu dispositivo, nunca transmitidos.</li>
+      <li><strong>Preferencias de la app</strong> — idioma, ajuste de vibración, aceptación del control de edad y estado premium. Almacenadas localmente solo en tu dispositivo.</li>
+    </ul>
 
-  <h3>Google AdMob</h3>
-  <p>We use Google AdMob to display ads to non-premium users. AdMob may collect device identifiers, IP address, and usage data to serve personalised or non-personalised ads. For details see Google's privacy policy: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>.</p>
+    <h2>2. SDKs de terceros</h2>
+    <p>La app integra los siguientes servicios de terceros, que pueden recopilar datos de forma independiente:</p>
 
-  <h3>RevenueCat</h3>
-  <p>We use RevenueCat to manage in-app purchases. RevenueCat may collect purchase history and device identifiers to verify entitlements. For details see RevenueCat's privacy policy: <a href="https://www.revenuecat.com/privacy">revenuecat.com/privacy</a>.</p>
+    <h3>Google AdMob</h3>
+    <p>Usamos Google AdMob para mostrar anuncios a usuarios no premium. AdMob puede recopilar identificadores de dispositivo, dirección IP y datos de uso para servir anuncios personalizados o no personalizados. Más detalles en la política de privacidad de Google: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>.</p>
 
-  <h3>Google Play Games Services (Android only)</h3>
-  <p>If you are signed in to Google Play Games on your Android device, the app submits your leaderboard scores (rounds played, sips drunk) and achievement progress to Google Play Games Services, associated with your Google account. See Google's privacy policy: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>. This feature is not present on iOS.</p>
+    <h3>RevenueCat</h3>
+    <p>Usamos RevenueCat para gestionar las compras dentro de la app. RevenueCat puede recopilar historial de compras e identificadores de dispositivo para verificar derechos de compra. Más detalles en la política de privacidad de RevenueCat: <a href="https://www.revenuecat.com/privacy">revenuecat.com/privacy</a>.</p>
 
-  <h2>3. Notifications</h2>
-  <p>The app may schedule local reminder notifications (e.g. to come back and play, or to resume a paused game). These are generated and scheduled entirely on your device — no notification data is sent to us or any third party.</p>
+    <h3>Google Play Games Services (solo Android)</h3>
+    <p>Si has iniciado sesión en Google Play Games en tu dispositivo Android, la app envía tus puntuaciones de clasificación (rondas jugadas, sorbos bebidos) y progreso de logros a Google Play Games Services, asociados a tu cuenta de Google. Consulta la política de privacidad de Google: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>. Esta función no está presente en iOS.</p>
 
-  <h2>4. Age restriction</h2>
-  <p>Rat Party is intended exclusively for adults of legal drinking age (18+). It is not directed at children. We do not knowingly collect data from anyone under 18.</p>
+    <h2>3. Notificaciones</h2>
+    <p>La app puede programar notificaciones locales de recordatorio (p. ej. para volver a jugar o reanudar una partida en pausa). Se generan y programan enteramente en tu dispositivo — no se envían datos de notificaciones a nosotros ni a terceros.</p>
 
-  <h2>5. Advertising</h2>
-  <p>Ads are shown to users who have not purchased the "Remove Ads" upgrade. We do not control which ads are shown — that is managed by Google AdMob. Users may opt out of personalised ads through their device's ad settings.</p>
+    <h2>4. Restricción de edad</h2>
+    <p>Rat Party está destinada exclusivamente a adultos con la edad legal para beber (18+). No está dirigida a menores. No recopilamos conscientemente datos de nadie menor de 18 años.</p>
 
-  <h2>6. In-app purchases</h2>
-  <p>Purchases are processed by Google Play or the Apple App Store, depending on your device. We do not handle or store payment information.</p>
+    <h2>5. Publicidad</h2>
+    <p>Se muestran anuncios a los usuarios que no han comprado la mejora "Quitar anuncios". No controlamos qué anuncios se muestran — eso lo gestiona Google AdMob. Los usuarios pueden desactivar los anuncios personalizados desde los ajustes de anuncios de su dispositivo.</p>
 
-  <h2>7. Data retention and deletion</h2>
-  <p>All locally stored data (player names, preferences) can be deleted at any time by uninstalling the app. We hold no data on our end to delete.</p>
+    <h2>6. Compras dentro de la app</h2>
+    <p>Las compras se procesan a través de Google Play o de la App Store de Apple, según tu dispositivo. No gestionamos ni almacenamos información de pago.</p>
 
-  <h2>8. Changes to this policy</h2>
-  <p>We may update this policy as the app evolves. Continued use of the app after changes constitutes acceptance of the updated policy.</p>
+    <h2>7. Conservación y eliminación de datos</h2>
+    <p>Todos los datos almacenados localmente (nombres de jugadores, preferencias) pueden eliminarse en cualquier momento desinstalando la app. No conservamos datos por nuestra parte que eliminar.</p>
 
-  <h2>9. Contact</h2>
-  <p>If you have any questions about this privacy policy, you can contact us at <a href="mailto:ratpartyapp@gmail.com">ratpartyapp@gmail.com</a>.</p>
+    <h2>8. Cambios en esta política</h2>
+    <p>Podemos actualizar esta política a medida que la app evolucione. El uso continuado de la app tras los cambios supone la aceptación de la política actualizada.</p>
+
+    <h2>9. Contacto</h2>
+    <p>Si tienes alguna pregunta sobre esta política de privacidad, puedes contactarnos en <a href="mailto:ratpartyapp@gmail.com">ratpartyapp@gmail.com</a>.</p>
+  </div>
+
+  <div class="lang-block" data-lang="en">
+    <h1>Privacy Policy — Rat Party</h1>
+    <p><em>Last updated: July 9, 2026</em></p>
+
+    <p>Rat Party ("we", "our", or "the app") is a local multiplayer drinking game for Android and iOS. This policy explains what data is collected and how it is used.</p>
+
+    <h2>1. Data we collect directly</h2>
+    <p>We do not collect, transmit, or store any personal data on our servers. The app works entirely offline. The only data stored is saved locally on your device:</p>
+    <ul>
+      <li><strong>Player names</strong> — entered by you, stored on your device only, never transmitted.</li>
+      <li><strong>App preferences</strong> — language, haptics setting, age gate acceptance, and premium status. Stored locally on your device only.</li>
+    </ul>
+
+    <h2>2. Third-party SDKs</h2>
+    <p>The app integrates the following third-party services, which may collect data independently:</p>
+
+    <h3>Google AdMob</h3>
+    <p>We use Google AdMob to display ads to non-premium users. AdMob may collect device identifiers, IP address, and usage data to serve personalised or non-personalised ads. For details see Google's privacy policy: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>.</p>
+
+    <h3>RevenueCat</h3>
+    <p>We use RevenueCat to manage in-app purchases. RevenueCat may collect purchase history and device identifiers to verify entitlements. For details see RevenueCat's privacy policy: <a href="https://www.revenuecat.com/privacy">revenuecat.com/privacy</a>.</p>
+
+    <h3>Google Play Games Services (Android only)</h3>
+    <p>If you are signed in to Google Play Games on your Android device, the app submits your leaderboard scores (rounds played, sips drunk) and achievement progress to Google Play Games Services, associated with your Google account. See Google's privacy policy: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>. This feature is not present on iOS.</p>
+
+    <h2>3. Notifications</h2>
+    <p>The app may schedule local reminder notifications (e.g. to come back and play, or to resume a paused game). These are generated and scheduled entirely on your device — no notification data is sent to us or any third party.</p>
+
+    <h2>4. Age restriction</h2>
+    <p>Rat Party is intended exclusively for adults of legal drinking age (18+). It is not directed at children. We do not knowingly collect data from anyone under 18.</p>
+
+    <h2>5. Advertising</h2>
+    <p>Ads are shown to users who have not purchased the "Remove Ads" upgrade. We do not control which ads are shown — that is managed by Google AdMob. Users may opt out of personalised ads through their device's ad settings.</p>
+
+    <h2>6. In-app purchases</h2>
+    <p>Purchases are processed by Google Play or the Apple App Store, depending on your device. We do not handle or store payment information.</p>
+
+    <h2>7. Data retention and deletion</h2>
+    <p>All locally stored data (player names, preferences) can be deleted at any time by uninstalling the app. We hold no data on our end to delete.</p>
+
+    <h2>8. Changes to this policy</h2>
+    <p>We may update this policy as the app evolves. Continued use of the app after changes constitutes acceptance of the updated policy.</p>
+
+    <h2>9. Contact</h2>
+    <p>If you have any questions about this privacy policy, you can contact us at <a href="mailto:ratpartyapp@gmail.com">ratpartyapp@gmail.com</a>.</p>
+  </div>
+
+  <div class="lang-block" data-lang="fr">
+    <h1>Politique de confidentialité — Rat Party</h1>
+    <p><em>Dernière mise à jour : 9 juillet 2026</em></p>
+
+    <p>Rat Party (« nous » ou « l'application ») est un jeu de soirée multijoueur local pour Android et iOS. Cette politique explique quelles données sont collectées et comment elles sont utilisées.</p>
+
+    <h2>1. Données que nous collectons directement</h2>
+    <p>Nous ne collectons, ne transmettons ni ne stockons aucune donnée personnelle sur nos serveurs. L'application fonctionne entièrement hors ligne. Les seules données stockées le sont localement sur votre appareil :</p>
+    <ul>
+      <li><strong>Noms des joueurs</strong> — saisis par vous, stockés uniquement sur votre appareil, jamais transmis.</li>
+      <li><strong>Préférences de l'application</strong> — langue, vibrations, acceptation du contrôle d'âge et statut premium. Stockées localement uniquement sur votre appareil.</li>
+    </ul>
+
+    <h2>2. SDK tiers</h2>
+    <p>L'application intègre les services tiers suivants, qui peuvent collecter des données de manière indépendante :</p>
+
+    <h3>Google AdMob</h3>
+    <p>Nous utilisons Google AdMob pour afficher des publicités aux utilisateurs non premium. AdMob peut collecter des identifiants d'appareil, l'adresse IP et des données d'utilisation pour diffuser des publicités personnalisées ou non. Détails dans la politique de confidentialité de Google : <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>.</p>
+
+    <h3>RevenueCat</h3>
+    <p>Nous utilisons RevenueCat pour gérer les achats intégrés. RevenueCat peut collecter l'historique des achats et des identifiants d'appareil pour vérifier les droits d'accès. Détails dans la politique de confidentialité de RevenueCat : <a href="https://www.revenuecat.com/privacy">revenuecat.com/privacy</a>.</p>
+
+    <h3>Google Play Games Services (Android uniquement)</h3>
+    <p>Si vous êtes connecté à Google Play Games sur votre appareil Android, l'application transmet vos scores de classement (manches jouées, gorgées bues) et votre progression dans les succès à Google Play Games Services, associés à votre compte Google. Voir la politique de confidentialité de Google : <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>. Cette fonctionnalité n'est pas présente sur iOS.</p>
+
+    <h2>3. Notifications</h2>
+    <p>L'application peut programmer des notifications locales de rappel (par ex. pour revenir jouer ou reprendre une partie en pause). Elles sont générées et programmées entièrement sur votre appareil — aucune donnée de notification ne nous est envoyée ni à un tiers.</p>
+
+    <h2>4. Restriction d'âge</h2>
+    <p>Rat Party est destinée exclusivement aux adultes ayant l'âge légal pour consommer de l'alcool (18 ans et plus). Elle ne s'adresse pas aux mineurs. Nous ne collectons pas sciemment de données concernant des personnes de moins de 18 ans.</p>
+
+    <h2>5. Publicité</h2>
+    <p>Des publicités sont affichées aux utilisateurs n'ayant pas acheté l'option « Supprimer les publicités ». Nous ne contrôlons pas les publicités diffusées — cela est géré par Google AdMob. Les utilisateurs peuvent désactiver les publicités personnalisées via les paramètres publicitaires de leur appareil.</p>
+
+    <h2>6. Achats intégrés</h2>
+    <p>Les achats sont traités par Google Play ou par l'App Store d'Apple, selon votre appareil. Nous ne gérons ni ne stockons d'informations de paiement.</p>
+
+    <h2>7. Conservation et suppression des données</h2>
+    <p>Toutes les données stockées localement (noms des joueurs, préférences) peuvent être supprimées à tout moment en désinstallant l'application. Nous ne conservons aucune donnée de notre côté à supprimer.</p>
+
+    <h2>8. Modifications de cette politique</h2>
+    <p>Nous pouvons mettre à jour cette politique à mesure que l'application évolue. L'utilisation continue de l'application après des modifications vaut acceptation de la politique mise à jour.</p>
+
+    <h2>9. Contact</h2>
+    <p>Pour toute question concernant cette politique de confidentialité, vous pouvez nous contacter à <a href="mailto:ratpartyapp@gmail.com">ratpartyapp@gmail.com</a>.</p>
+  </div>
+
+  <div class="lang-block" data-lang="it">
+    <h1>Informativa sulla privacy — Rat Party</h1>
+    <p><em>Ultimo aggiornamento: 9 luglio 2026</em></p>
+
+    <p>Rat Party ("noi" o "l'app") è un gioco da festa multiplayer locale per Android e iOS. Questa informativa spiega quali dati vengono raccolti e come vengono utilizzati.</p>
+
+    <h2>1. Dati raccolti direttamente</h2>
+    <p>Non raccogliamo, trasmettiamo né conserviamo dati personali sui nostri server. L'app funziona interamente offline. Gli unici dati salvati sono memorizzati localmente sul tuo dispositivo:</p>
+    <ul>
+      <li><strong>Nomi dei giocatori</strong> — inseriti da te, memorizzati solo sul tuo dispositivo, mai trasmessi.</li>
+      <li><strong>Preferenze dell'app</strong> — lingua, impostazione vibrazione, accettazione del controllo età e stato premium. Memorizzate localmente solo sul tuo dispositivo.</li>
+    </ul>
+
+    <h2>2. SDK di terze parti</h2>
+    <p>L'app integra i seguenti servizi di terze parti, che potrebbero raccogliere dati in modo indipendente:</p>
+
+    <h3>Google AdMob</h3>
+    <p>Usiamo Google AdMob per mostrare annunci agli utenti non premium. AdMob può raccogliere identificatori del dispositivo, indirizzo IP e dati di utilizzo per fornire annunci personalizzati o non personalizzati. Dettagli nell'informativa sulla privacy di Google: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>.</p>
+
+    <h3>RevenueCat</h3>
+    <p>Usiamo RevenueCat per gestire gli acquisti in-app. RevenueCat può raccogliere lo storico degli acquisti e identificatori del dispositivo per verificare i diritti di acquisto. Dettagli nell'informativa sulla privacy di RevenueCat: <a href="https://www.revenuecat.com/privacy">revenuecat.com/privacy</a>.</p>
+
+    <h3>Google Play Games Services (solo Android)</h3>
+    <p>Se hai eseguito l'accesso a Google Play Games sul tuo dispositivo Android, l'app invia i tuoi punteggi in classifica (round giocati, sorsi bevuti) e i progressi degli obiettivi a Google Play Games Services, associati al tuo account Google. Consulta l'informativa sulla privacy di Google: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>. Questa funzione non è presente su iOS.</p>
+
+    <h2>3. Notifiche</h2>
+    <p>L'app può programmare notifiche di promemoria locali (ad es. per tornare a giocare o riprendere una partita in pausa). Vengono generate e programmate interamente sul tuo dispositivo — nessun dato di notifica viene inviato a noi o a terze parti.</p>
+
+    <h2>4. Restrizione di età</h2>
+    <p>Rat Party è destinata esclusivamente ad adulti maggiorenni secondo l'età legale per bere (18+). Non è rivolta ai minori. Non raccogliamo consapevolmente dati di persone di età inferiore a 18 anni.</p>
+
+    <h2>5. Pubblicità</h2>
+    <p>Gli annunci vengono mostrati agli utenti che non hanno acquistato l'upgrade "Rimuovi annunci". Non controlliamo quali annunci vengono mostrati — questo è gestito da Google AdMob. Gli utenti possono disattivare gli annunci personalizzati dalle impostazioni pubblicitarie del proprio dispositivo.</p>
+
+    <h2>6. Acquisti in-app</h2>
+    <p>Gli acquisti vengono elaborati tramite Google Play o l'App Store di Apple, a seconda del dispositivo. Non gestiamo né conserviamo informazioni di pagamento.</p>
+
+    <h2>7. Conservazione ed eliminazione dei dati</h2>
+    <p>Tutti i dati memorizzati localmente (nomi dei giocatori, preferenze) possono essere eliminati in qualsiasi momento disinstallando l'app. Non conserviamo alcun dato da parte nostra da eliminare.</p>
+
+    <h2>8. Modifiche a questa informativa</h2>
+    <p>Potremmo aggiornare questa informativa con l'evolversi dell'app. L'uso continuato dell'app dopo le modifiche costituisce accettazione dell'informativa aggiornata.</p>
+
+    <h2>9. Contatti</h2>
+    <p>Per qualsiasi domanda su questa informativa sulla privacy, puoi contattarci all'indirizzo <a href="mailto:ratpartyapp@gmail.com">ratpartyapp@gmail.com</a>.</p>
+  </div>
+
+  <div class="lang-block" data-lang="de">
+    <h1>Datenschutzerklärung — Rat Party</h1>
+    <p><em>Zuletzt aktualisiert: 9. Juli 2026</em></p>
+
+    <p>Rat Party ("wir" oder "die App") ist ein lokales Mehrspieler-Trinkspiel für Android und iOS. Diese Erklärung beschreibt, welche Daten erfasst werden und wie sie verwendet werden.</p>
+
+    <h2>1. Daten, die wir direkt erfassen</h2>
+    <p>Wir erfassen, übertragen oder speichern keine personenbezogenen Daten auf unseren Servern. Die App funktioniert vollständig offline. Die einzigen gespeicherten Daten werden lokal auf deinem Gerät abgelegt:</p>
+    <ul>
+      <li><strong>Spielernamen</strong> — von dir eingegeben, nur auf deinem Gerät gespeichert, niemals übertragen.</li>
+      <li><strong>App-Einstellungen</strong> — Sprache, Vibrationseinstellung, Bestätigung der Altersfreigabe und Premium-Status. Nur lokal auf deinem Gerät gespeichert.</li>
+    </ul>
+
+    <h2>2. SDKs von Drittanbietern</h2>
+    <p>Die App integriert die folgenden Drittanbieterdienste, die unabhängig Daten erfassen können:</p>
+
+    <h3>Google AdMob</h3>
+    <p>Wir verwenden Google AdMob, um Nicht-Premium-Nutzern Werbung anzuzeigen. AdMob kann Geräte-IDs, IP-Adresse und Nutzungsdaten erfassen, um personalisierte oder nicht personalisierte Werbung auszuliefern. Details in Googles Datenschutzerklärung: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>.</p>
+
+    <h3>RevenueCat</h3>
+    <p>Wir verwenden RevenueCat zur Verwaltung von In-App-Käufen. RevenueCat kann Kaufhistorie und Geräte-IDs erfassen, um Berechtigungen zu überprüfen. Details in RevenueCats Datenschutzerklärung: <a href="https://www.revenuecat.com/privacy">revenuecat.com/privacy</a>.</p>
+
+    <h3>Google Play Games Services (nur Android)</h3>
+    <p>Wenn du auf deinem Android-Gerät bei Google Play Games angemeldet bist, übermittelt die App deine Bestenlisten-Werte (gespielte Runden, getrunkene Schlucke) und deinen Erfolgsfortschritt an Google Play Games Services, verknüpft mit deinem Google-Konto. Siehe Googles Datenschutzerklärung: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>. Diese Funktion ist unter iOS nicht vorhanden.</p>
+
+    <h2>3. Benachrichtigungen</h2>
+    <p>Die App kann lokale Erinnerungsbenachrichtigungen planen (z. B. um zum Spielen zurückzukehren oder eine pausierte Partie fortzusetzen). Diese werden vollständig auf deinem Gerät erzeugt und geplant — es werden keine Benachrichtigungsdaten an uns oder Dritte gesendet.</p>
+
+    <h2>4. Altersbeschränkung</h2>
+    <p>Rat Party richtet sich ausschließlich an Erwachsene im gesetzlichen Trinkalter (18+). Sie richtet sich nicht an Kinder. Wir erfassen wissentlich keine Daten von Personen unter 18 Jahren.</p>
+
+    <h2>5. Werbung</h2>
+    <p>Nutzern, die das Upgrade "Werbung entfernen" nicht gekauft haben, wird Werbung angezeigt. Wir haben keinen Einfluss darauf, welche Werbung angezeigt wird — das wird von Google AdMob verwaltet. Nutzer können personalisierte Werbung über die Werbeeinstellungen ihres Geräts deaktivieren.</p>
+
+    <h2>6. In-App-Käufe</h2>
+    <p>Käufe werden je nach Gerät über Google Play oder den Apple App Store abgewickelt. Wir verarbeiten oder speichern keine Zahlungsinformationen.</p>
+
+    <h2>7. Datenspeicherung und -löschung</h2>
+    <p>Alle lokal gespeicherten Daten (Spielernamen, Einstellungen) können jederzeit durch Deinstallation der App gelöscht werden. Wir speichern unsererseits keine Daten, die gelöscht werden müssten.</p>
+
+    <h2>8. Änderungen dieser Erklärung</h2>
+    <p>Wir können diese Erklärung im Zuge der Weiterentwicklung der App aktualisieren. Die fortgesetzte Nutzung der App nach Änderungen gilt als Zustimmung zur aktualisierten Erklärung.</p>
+
+    <h2>9. Kontakt</h2>
+    <p>Bei Fragen zu dieser Datenschutzerklärung kannst du uns unter <a href="mailto:ratpartyapp@gmail.com">ratpartyapp@gmail.com</a> kontaktieren.</p>
+  </div>
+
+  <div class="lang-block" data-lang="pt">
+    <h1>Política de Privacidade — Rat Party</h1>
+    <p><em>Última atualização: 9 de julho de 2026</em></p>
+
+    <p>Rat Party ("nós" ou "o app") é um jogo de festa multijogador local para Android e iOS. Esta política explica quais dados são coletados e como são usados.</p>
+
+    <h2>1. Dados que coletamos diretamente</h2>
+    <p>Não coletamos, transmitimos ou armazenamos nenhum dado pessoal em nossos servidores. O app funciona totalmente offline. Os únicos dados armazenados ficam salvos localmente no seu dispositivo:</p>
+    <ul>
+      <li><strong>Nomes dos jogadores</strong> — inseridos por você, armazenados apenas no seu dispositivo, nunca transmitidos.</li>
+      <li><strong>Preferências do app</strong> — idioma, configuração de vibração, aceitação do controle de idade e status premium. Armazenadas localmente apenas no seu dispositivo.</li>
+    </ul>
+
+    <h2>2. SDKs de terceiros</h2>
+    <p>O app integra os seguintes serviços de terceiros, que podem coletar dados de forma independente:</p>
+
+    <h3>Google AdMob</h3>
+    <p>Usamos o Google AdMob para exibir anúncios a usuários não premium. O AdMob pode coletar identificadores de dispositivo, endereço IP e dados de uso para exibir anúncios personalizados ou não personalizados. Detalhes na política de privacidade do Google: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>.</p>
+
+    <h3>RevenueCat</h3>
+    <p>Usamos o RevenueCat para gerenciar as compras no app. O RevenueCat pode coletar histórico de compras e identificadores de dispositivo para verificar direitos de compra. Detalhes na política de privacidade do RevenueCat: <a href="https://www.revenuecat.com/privacy">revenuecat.com/privacy</a>.</p>
+
+    <h3>Google Play Games Services (somente Android)</h3>
+    <p>Se você estiver conectado ao Google Play Games no seu dispositivo Android, o app envia suas pontuações no ranking (rodadas jogadas, goles bebidos) e progresso de conquistas ao Google Play Games Services, associados à sua conta Google. Veja a política de privacidade do Google: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>. Este recurso não está presente no iOS.</p>
+
+    <h2>3. Notificações</h2>
+    <p>O app pode agendar notificações locais de lembrete (por ex. para voltar a jogar ou retomar uma partida pausada). Elas são geradas e agendadas inteiramente no seu dispositivo — nenhum dado de notificação é enviado a nós ou a terceiros.</p>
+
+    <h2>4. Restrição de idade</h2>
+    <p>Rat Party é destinado exclusivamente a adultos na idade legal para consumir álcool (18+). Não é direcionado a crianças. Não coletamos intencionalmente dados de menores de 18 anos.</p>
+
+    <h2>5. Publicidade</h2>
+    <p>Anúncios são exibidos a usuários que não compraram o upgrade "Remover anúncios". Não controlamos quais anúncios são exibidos — isso é gerenciado pelo Google AdMob. Os usuários podem desativar anúncios personalizados nas configurações de anúncios do dispositivo.</p>
+
+    <h2>6. Compras no app</h2>
+    <p>As compras são processadas pelo Google Play ou pela App Store da Apple, dependendo do seu dispositivo. Não lidamos com nem armazenamos informações de pagamento.</p>
+
+    <h2>7. Retenção e exclusão de dados</h2>
+    <p>Todos os dados armazenados localmente (nomes dos jogadores, preferências) podem ser excluídos a qualquer momento desinstalando o app. Não retemos nenhum dado do nosso lado para excluir.</p>
+
+    <h2>8. Alterações nesta política</h2>
+    <p>Podemos atualizar esta política à medida que o app evolui. O uso continuado do app após as alterações constitui aceitação da política atualizada.</p>
+
+    <h2>9. Contato</h2>
+    <p>Se tiver dúvidas sobre esta política de privacidade, entre em contato conosco em <a href="mailto:ratpartyapp@gmail.com">ratpartyapp@gmail.com</a>.</p>
+  </div>
+
+  <script>
+    (function () {
+      var supported = ['es', 'en', 'fr', 'it', 'de', 'pt'];
+      var select = document.getElementById('langSelect');
+      var blocks = document.querySelectorAll('.lang-block');
+
+      function show(lang) {
+        blocks.forEach(function (b) {
+          b.classList.toggle('active', b.dataset.lang === lang);
+        });
+        select.value = lang;
+        document.documentElement.lang = lang;
+      }
+
+      select.addEventListener('change', function () {
+        show(this.value);
+        localStorage.setItem('ratparty-privacy-lang', this.value);
+      });
+
+      var saved = localStorage.getItem('ratparty-privacy-lang');
+      var browserLang = (navigator.language || 'es').slice(0, 2);
+      var initial = saved || (supported.indexOf(browserLang) !== -1 ? browserLang : 'es');
+      show(initial);
+    })();
+  </script>
 </body>
 </html>
